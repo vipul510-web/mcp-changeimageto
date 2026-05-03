@@ -1,7 +1,7 @@
 [project]
 name = "mcp-changeimageto"
 version = "0.1.0"
-description = "MCP server exposing ChangeImageTo image editing APIs (remove background, upscale, OCR, bulk tools, and more)"
+description = "Image editing MCP server for Cursor & Claude: remove background, blur/grayscale BG, upscale, OCR, PDF, Gemini text edit, inpainting, bulk resize/convert/quality (Model Context Protocol)"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
