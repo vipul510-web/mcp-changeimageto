@@ -1,0 +1,26 @@
+[project]
+name = "mcp-changeimageto"
+version = "0.1.0"
+description = "MCP server exposing ChangeImageTo image editing APIs (remove background, upscale, OCR, bulk tools, and more)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://www.changeimageto.com"
+Repository = "https://github.com/vipul510-web/mcp-changeimageto"
+"Bug Tracker" = "https://github.com/vipul510-web/mcp-changeimageto/issues"
+
+[project.scripts]
+mcp-changeimageto = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["server.py"]
